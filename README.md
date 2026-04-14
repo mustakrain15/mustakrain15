@@ -31,7 +31,7 @@
 </div>
 
 <h2>🎯 Professional Summary</h2>
-<p>I am Mustak Rain, currently studying Master's in Data Science at the University of Sunderland. I am passionate about data analysis, machine learning, artificial intelligence, and building data-driven solutions. I enjoy working with datasets, finding useful insights, and applying analytical skills to solve real-world problems. My goal is to grow as a data science professional and contribute to impactful projects in analytics, AI, and intelligent systems.</p>
+<p>I am MD Mustak Rain, currently Graduate of Master's in Data Science at the University of Sunderland. I am passionate about data analysis, machine learning, artificial intelligence, and building data-driven solutions. I enjoy working with datasets, finding useful insights, and applying analytical skills to solve real-world problems. My goal is to grow as a data science professional and contribute to impactful projects in analytics, AI, and intelligent systems.</p>
 
 <h2>🎓 Education</h2>
 <ul>
