@@ -1,6 +1,6 @@
 <div align="center">
   
-  <h1>Mustak Rain</h1>
+  <h1>MD Mustak Rain</h1>
   
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=20C20E&center=true&vCenter=true&width=500&lines=Data+Science+Student;Aspiring+Data+Scientist;Machine+Learning+Enthusiast" alt="Typing Animation" />
   
